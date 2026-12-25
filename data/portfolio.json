@@ -1,0 +1,92 @@
+[
+  {
+    "id": "project-1",
+    "title": "Corporate Landing Page",
+    "image": "kom.png",
+    "category": "web",
+    "techStack": ["HTML", "CSS", "JavaScript"],
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    "link": "https://example.com/project-1"
+  },
+  {
+    "id": "project-2",
+    "title": "E-Commerce Storefront",
+    "image": "future_of_work_concept_illustration.jpg",
+    "category": "web",
+    "techStack": ["React", "Node.js", "MongoDB"],
+    "description": "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+    "link": "https://example.com/project-2"
+  },
+  {
+    "id": "project-3",
+    "title": "Habit Tracker App",
+    "image": "hero.png",
+    "category": "mobile",
+    "techStack": ["Flutter", "Dart", "Firebase"],
+    "description": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.",
+    "link": "https://example.com/project-3"
+  },
+  {
+    "id": "project-4",
+    "title": "Fitness Coaching Interface",
+    "image": "kom.png",
+    "category": "mobile",
+    "techStack": ["Kotlin", "Jetpack Compose", "SQLite"],
+    "description": "Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+    "link": "https://example.com/project-4"
+  },
+  {
+    "id": "project-5",
+    "title": "Brand Identity System",
+    "image": "future_of_work_concept_illustration.jpg",
+    "category": "design",
+    "techStack": ["Figma", "Illustrator", "Photoshop"],
+    "description": "Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium.",
+    "link": "https://example.com/project-5"
+  },
+  {
+    "id": "project-6",
+    "title": "Portfolio Dashboard UI",
+    "image": "hero.png",
+    "category": "design",
+    "techStack": ["Figma", "Tailwind CSS", "JavaScript"],
+    "description": "Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores.",
+    "link": "https://example.com/project-6"
+  },
+  {
+    "id": "project-7",
+    "title": "Task Management API",
+    "image": "kom.png",
+    "category": "backend",
+    "techStack": ["Go", "PostgreSQL", "Docker"],
+    "description": "Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit.",
+    "link": "https://example.com/project-7"
+  },
+  {
+    "id": "project-8",
+    "title": "Realtime Chat Service",
+    "image": "future_of_work_concept_illustration.jpg",
+    "category": "backend",
+    "techStack": ["Node.js", "Socket.IO", "Redis"],
+    "description": "Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur.",
+    "link": "https://example.com/project-8"
+  },
+  {
+    "id": "project-9",
+    "title": "Cloud Practitioner Certification",
+    "image": "kom.png",
+    "category": "certification",
+    "techStack": ["AWS", "Cloud Fundamentals"],
+    "description": "Lorem ipsum certification entry recognising foundational cloud competency.",
+    "link": "https://example.com/project-9"
+  },
+  {
+    "id": "project-10",
+    "title": "UX Design Certification",
+    "image": "future_of_work_concept_illustration.jpg",
+    "category": "certification",
+    "techStack": ["Figma", "Design Systems"],
+    "description": "Lorem ipsum certification entry recognising user experience design training.",
+    "link": "https://example.com/project-10"
+  }
+]

@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8"> <!--baca emoji-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!--responsif di hp agar otomatis-->
+    <title>Portofolio Saya</title> <!--judul tab-->
+    <link rel="stylesheet" href="style.css"> <!--menghubungkan css-->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet"> <!--menghubungkan font-->
+</head>
+
+<body class="dark">
+    <nav class="navbar">
+  <div class="nav-container">
+    <ul class="nav-menu">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#pendidikan">Pendidikan</a></li>
+      <li><a href="#karya">Karya</a></li>
+      <li><a href="#kontak">Kontak</a></li>
+    </ul>
+
+    <button id="themeToggle" class="theme-toggle">🌙</button>
+  </div>
+</nav>
+
+ <!--membuat list navigasi-->
+    </section>
+
+    <section class="hero reveal" id="Home"> <!--membuat section (BAB) dengan class Hero-->
+        <div class="konten"><!--membuat (Subbab) dengan class konten-->
+            <img src="hero.png" alt="gambar awal">
+            <h3>Halo, nama saya</h3>
+            <h1>Sikha Hita Priyanti</h1>
+            <p>Saya adalah seorang <span>Mahasiswa </span>yang suka membuat hal-hal keren di internet tapi tidak bisa menerapkannya dan malas mengikuti perkembangannya.</p>
+            <a href="#karya" class="tombol">Lihat Karya Saya</a> 
+            <a href="cv.pdf" class="tombol" download>Download CV</a>
+        </div>
+    </section>
+
+    <section class="pendidikan reveal" id="pendidikan">
+    <h1 class="judul-section">Riwayat Pendidikan</h1>
+    
+    <div class="timeline-baru">
+        
+        <div class="timeline-item">
+            <div class="titik"></div>
+            <div class="tahun">2010 - 2012</div> <div class="isi">
+                <h3>TK Santo Yoshep</h3>
+            </div> 
+        </div>
+         <div class="timeline-item">
+            <div class="titik"></div>
+            <div class="tahun">2012 - 2018</div> <div class="isi">
+                <h3>SD Negeri 2 Semarapura</h3>
+            </div>
+         </div>
+        <div class="timeline-item">
+            <div class="titik"></div>
+            <div class="tahun">2018 - 2021</div> <div class="isi">
+                <h3>SMP Negeri 2 Semarapura</h3>
+            </div>
+        </div>
+        <div class="timeline-item">
+            <div class="titik"></div>
+            <div class="tahun">2021 - 2025</div> <div class="isi">
+                <h3>SMA Negeri 2 Semarapura</h3>
+                <p>Jurusan IPA</p>
+            </div>
+        </div>
+
+            <div class="timeline-item">
+            <div class="titik"></div>
+            <div class="tahun">2025 - Sekarang</div> <div class="isi">
+                <h3>Universitas Udayana</h3>
+                <p>Jurusan Teknologi Informasi</p>
+            </div>
+        </div>
+</section>
+
+<section class="work reveal" id="karya"> <!--membuat section (BAB) dengan class footer-->
+    <h1 class="judul">KARYA TERBARU</h1>
+    <p style="color:#aaa; margin-bottom:30px;">
+    Beberapa project yang pernah saya kerjakan
+</p>
+    <div class="row">
+        <div class="work-col" onclick="alert('Detail project coming soon!')">
+            <img src="kom.png" alt="gambar karya 1">
+            <div class="layer">
+                <h3>Sistem Informasi Akademik</h3>
+            </div>
+        </div>
+        <div class="work-col" onclick="alert('Detail project coming soon!')">
+            <img src="kom.png" alt="gambar karya 2">
+            <div class="layer">
+                <h3>Aplikasi Pengelolaan Keuangan</h3>
+            </div>
+        </div>
+       <div class="work-col" onclick="alert('Detail project coming soon!')">
+            <img src="kom.png" alt="gambar karya 3">
+            <div class="layer">
+                <h3>Website E-Commerce</h3>
+            </div>
+        </div>
+</div>
+</section>
+
+      <section class="contac reveal" id="kontak">
+    <p class="judulsec">My Media Sosial</p>
+    <div class="roww">
+        <div class="contac-y">
+            <img src="ig.png" alt="Instagram">
+            <h3>Sikhapryn</h3>
+        </div>
+        <div class="contac-y">
+            <img src="line.png" alt="Line">
+            <h3>sikhahitapriyanti</h3>
+        </div>
+        <div class="contac-y">
+            <img src="link.png" alt="LinkedIn">
+            <h3>Sikha Hita Priyanti</h3>
+        </div>
+    </div>
+    <p style="margin-top:40px; font-size:14px; color:#777;">
+    © 2026 Sikha Hita Priyanti. All rights reserved.
+</p>
+</section>
+
+
+
+<script>
+    window.addEventListener("scroll", function () {
+        const reveals = document.querySelectorAll(".reveal");
+
+        for (let i = 0; i < reveals.length; i++) {
+            const windowHeight = window.innerHeight;
+            const elementTop = reveals[i].getBoundingClientRect().top;
+            const elementVisible = 150;
+
+            if (elementTop < windowHeight - elementVisible) {
+                reveals[i].classList.add("active");
+            } else {
+                reveals[i].classList.remove("active");
+            }
+        }
+    });
+</script>
+
+<script>
+  const toggle = document.getElementById("themeToggle");
+
+  toggle.addEventListener("click", () => {
+    document.body.classList.toggle("light");
+
+    if (document.body.classList.contains("light")) {
+      toggle.textContent = "🌙"; // lagi light, klik buat balik dark
+    } else {
+      toggle.textContent = "☀️"; // lagi dark
+    }
+  });
+</script>
+
+
+
+
+<script>
+  let lastScroll = 0;
+  const navbar = document.querySelector(".navbar");
+
+  window.addEventListener("scroll", () => {
+    let currentScroll = window.pageYOffset;
+
+    if (currentScroll > lastScroll) {
+      navbar.classList.add("hide");
+    } else {
+      navbar.classList.remove("hide");
+    }
+
+    lastScroll = currentScroll;
+  });
+</script>
+
+
+</body>
+</html>
+

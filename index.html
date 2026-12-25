@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">Sikha.</a>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <a href="#contact" class="btn-hire">Hire Me</a>
+        </div>
+    </nav>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero" id="home">
+        <!-- Hero content: two-column layout with text on the left and
+             the circular glowing Icon Photo on the right. -->
+        <div class="hero-content">
+            <div class="hero-text">
+                <p class="hero-greeting">Hello, I'm</p>
+                <h1 class="hero-name">Sikha Hita Priyanti</h1>
+                <p class="hero-profession">Information Technology Student</p>
+                <p class="hero-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn-primary">View My Work</a>
+                    <a href="#contact" class="btn-secondary">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-photo">
+                <img src="assets/images/bg-icon.jpg" alt="Sikha Hita Priyanti profile photo">
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section class="about" id="about">
+        <!-- Task 2.2: two-column grid, Lorem Ipsum description,
+             experience list, Download CV anchor, Info Cards
+             (Location, Email, Phone, Languages). -->
+        <div class="about-grid">
+            <div class="about-text">
+                <h2 class="section-title">About <span>Me</span></h2>
+                <p class="about-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+                <p class="about-description">Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium.</p>
+                <ul class="about-experience">
+                    <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                    <li>Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</li>
+                    <li>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</li>
+                    <li>Nisi ut aliquip ex ea commodo consequat duis aute irure dolor.</li>
+                </ul>
+                <a href="cv.pdf" download="cv.pdf" class="btn-cv">Download CV</a>
+            </div>
+            <div class="about-info">
+                <div class="info-card">
+                    <span class="info-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+                    </span>
+                    <div class="info-body">
+                        <h3 class="info-label">Location</h3>
+                        <p class="info-value">Lorem Ipsum City, Country</p>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <span class="info-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                    </span>
+                    <div class="info-body">
+                        <h3 class="info-label">Email</h3>
+                        <p class="info-value">lorem.ipsum@example.com</p>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <span class="info-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.8a2 2 0 0 1-.4 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+                    </span>
+                    <div class="info-body">
+                        <h3 class="info-label">Phone</h3>
+                        <p class="info-value">+00 1234 5678</p>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <span class="info-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                    </span>
+                    <div class="info-body">
+                        <h3 class="info-label">Languages</h3>
+                        <p class="info-value">Lorem, Ipsum, Dolor</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SERVICES SECTION ===== -->
+    <section class="services" id="services">
+        <!-- Task 2.3: grid of exactly four Service Cards
+             (blue icon, title, Lorem Ipsum description). -->
+        <div class="services-container">
+            <h2 class="section-title">My <span>Services</span></h2>
+            <div class="services-grid">
+                <article class="service-card">
+                    <span class="service-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16l-1.5 11.5a2 2 0 0 1-2 1.5H7.5a2 2 0 0 1-2-1.5L4 5z"/><path d="M8 9h8"/><path d="M9 5a3 3 0 0 1 6 0"/></svg>
+                    </span>
+                    <h3 class="service-title">Web Development</h3>
+                    <p class="service-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                </article>
+                <article class="service-card">
+                    <span class="service-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3a15.3 15.3 0 0 1 4 9 15.3 15.3 0 0 1-4 9 15.3 15.3 0 0 1-4-9 15.3 15.3 0 0 1 4-9z"/><path d="M3.2 9h17.6"/><path d="M3.2 15h17.6"/></svg>
+                    </span>
+                    <h3 class="service-title">UI/UX Design</h3>
+                    <p class="service-description">Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat duis aute irure.</p>
+                </article>
+                <article class="service-card">
+                    <span class="service-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18.5h2"/></svg>
+                    </span>
+                    <h3 class="service-title">Mobile Development</h3>
+                    <p class="service-description">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur excepteur sint occaecat.</p>
+                </article>
+                <article class="service-card">
+                    <span class="service-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>
+                    </span>
+                    <h3 class="service-title">Backend Development</h3>
+                    <p class="service-description">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam eaque.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PROJECTS SECTION ===== -->
+    <section class="projects" id="projects">
+        <!-- Mount points consumed by js/main.js -->
+        <div class="project-filters" id="project-filters"></div>
+        <div class="project-grid" id="project-grid"></div>
+    </section>
+
+    <!-- ===== PROJECT DETAIL MODAL (Task 4.1) ===== -->
+    <!-- Hidden by default; populated and toggled by js/main.js. -->
+    <div class="modal-overlay" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <button type="button" class="modal-close" id="modal-close" aria-label="Close project details">&times;</button>
+            <img class="modal-image" id="modal-image" src="" alt="">
+            <div class="modal-body">
+                <h3 class="modal-title" id="modal-title"></h3>
+                <p class="modal-description" id="modal-description"></p>
+                <ul class="tech-chips modal-tech-chips" id="modal-tech"></ul>
+                <a class="modal-link" id="modal-link" href="#" target="_blank" rel="noopener">View Project</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== CTA BANNER + FOOTER (continuous gradient band) ===== -->
+    <!-- The wrapper carries one gradient that resolves to pure black at
+         the page bottom, so #cta and the footer share a single
+         continuous background with no hard cut line (Req 6.1, 6.4). -->
+    <div class="bottom-band">
+    <section class="cta" id="cta">
+        <!-- Requirements 6.1: full-width CTA band with heading + contact button. -->
+        <div class="cta-content">
+            <h2 class="cta-heading">Let's Work Together</h2>
+            <p class="cta-text">Have a project in mind? Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore.</p>
+            <a href="#contact" class="btn-primary cta-button">Get In Touch</a>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER / CONTACT TARGET ===== -->
+    <footer class="footer" id="contact">
+        <!-- Requirements 6.2, 6.3: social anchors wrapping the icon assets,
+             each opening in a new tab with rel="noopener". Placeholder
+             https URLs to be replaced with the owner's real profiles. -->
+        <div class="social-links">
+            <a href="https://instagram.com/username" target="_blank" rel="noopener" aria-label="Instagram profile">
+                <img src="ig.png" alt="Instagram profile icon">
+            </a>
+            <a href="https://line.me/R/ti/p/username" target="_blank" rel="noopener" aria-label="LINE profile">
+                <img src="line.png" alt="LINE profile icon">
+            </a>
+            <a href="https://linkedin.com/in/username" target="_blank" rel="noopener" aria-label="LinkedIn profile">
+                <img src="link.png" alt="LinkedIn profile icon">
+            </a>
+        </div>
+    </footer>
+    </div>
+
+    <script src="js/main.js" defer></script>
+</body>
+</html>

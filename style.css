@@ -1,0 +1,695 @@
+/* Reset dasar agar tidak ada jarak aneh */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px; /* Memberi jarak 80px dari atas saat finish scroll */
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Mengatur latar belakang halaman */
+body {
+    background: radial-gradient(circle at top, #1f2b46, #0a0a0a);
+    color: #ffffff; /* Warna teks putih */
+}
+
+/* ===== NAVBAR BASE ===== */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.75);
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+  height: 70px;
+  display: flex;
+  align-items: center;
+}
+
+.nav-container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 14px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-menu {
+  list-style: none;
+  display: flex;
+  gap: 28px;
+  padding: 0;
+  margin: 0;
+}
+
+.nav-menu a {
+  text-decoration: none;
+  font-weight: 500;
+  color: #222;
+  position: relative;
+  transition: 0.3s ease;
+   display: flex;
+  align-items: center;
+  height: 50px;
+}
+
+/* underline hover */
+.nav-menu a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0%;
+  height: 2px;
+  background: linear-gradient(90deg, #4facfe, #00f2fe);
+  transition: 0.3s ease;
+}
+
+.nav-menu a:hover::after {
+  width: 100%;
+}
+
+/* ===== TOGGLE BUTTON ===== */
+.theme-toggle {
+  background: none;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  padding: 6px 10px;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+.theme-toggle:hover {
+  background: rgba(0, 0, 0, 0.05);
+}
+
+/* ===== DARK MODE ===== */
+/* ===== DEFAULT (DARK MODE) ===== */
+.navbar {
+  background: rgba(20, 20, 20, 0.9);
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.nav-menu a {
+  color: #eee;
+}
+
+/* ===== LIGHT MODE ===== */
+body.light .navbar {
+  background: rgba(255, 255, 255, 0.8);
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+body.light .nav-menu a {
+  color: #222;
+}
+
+body.light .theme-toggle:hover {
+  background: rgba(0,0,0,0.05);
+}
+
+
+
+/* Mengatur area Hero agar memenuhi layar */
+.hero {
+    height: 100vh; /* Tinggi 100% layar komputer/HP */
+    display: flex;
+    justify-content: center; /* Menengahkan ke samping */
+    align-items: center; /* Menengahkan ke atas-bawah */
+    text-align: center;
+    padding: 0 20px;
+    
+}
+
+/* Mengatur ukuran Nama Besar */
+.hero h1 {
+   font-size: 3.5rem;
+    margin: 10px 0;
+    
+    /* Membuat Teks Gradasi */
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    
+    /* Efek Bayangan Bersinar */
+    filter: drop-shadow(0 0 10px rgba(79, 172, 254, 0.3));
+}
+
+.hero img {
+    width: 300px; /* Atur lebar gambar sesuai kebutuhan */
+    margin-bottom: 20px; /* Jarak antara gambar dan teks */
+}
+/* Mengatur tulisan kecil */
+.hero h3 {
+    font-size: 1.2rem;
+    color: #aaaaaa; /* Warna abu-abu */
+}
+
+.hero p {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+    max-width: 600px; /* Agar kalimat tidak terlalu panjang ke samping */
+    line-height: 1.6;
+}
+
+.hero span {
+    color: #4facfe;
+    font-weight: bold;
+}
+
+/* Desain Tombol */
+.tombol {
+    text-decoration: none;
+    background-color: #4facfe;
+    color: #fff;
+    padding: 12px 30px;
+    border-radius: 50px; /* Membuat tombol lonjong/bulat */
+    font-weight: bold;
+    transition: 0.3s; /* Efek animasi halus */
+}
+
+/* Efek saat tombol disentuh mouse (Hover) */
+.tombol:hover {
+    background-color: #00f2fe; /* Warna berubah jadi lebih terang */
+    transform: scale(1.1); /* Tombol sedikit membesar */
+}
+
+/* --- TAMPILAN KHUSUS HP (RESPONSIF) --- */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2.5rem; /* Ukuran font mengecil di HP */
+    }
+    
+    .hero p {
+        font-size: 1rem;
+    }
+}
+
+/* Section about */
+.pendidikan {
+    min-height: 100vh;   /* Paksa tinggi satu layar */
+    padding-top: 120px; /* Biar tidak ketiban navbar */
+}
+
+/* Judul agar rapi di tengah */
+.judul-section {
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 40px;
+    font-size: 2.5rem;
+    color: #4facfe;
+}
+
+/* 1. Membuat GARIS LURUS vertikal */
+/* --- CONTAINER UTAMA --- */
+.timeline {
+    position: relative;
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 20px 0; /* Tambah padding agar garis tidak mepet atas/bawah */
+    border: none !important; /* Mencegah border sisa muncul */
+}
+
+/* MEMBUAT GARIS TENGAH (TIANG) */
+.timeline::after {
+    content: '';
+    position: absolute;
+    width: 4px;
+    background-color: #4facfe;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    margin-left: -2px; /* Agar pas di tengah garis 4px */
+}
+
+/* --- 1. CONTAINER UTAMA (Jalan Raya) --- */
+.timeline-baru {
+    position: relative;
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 20px 0;
+}
+
+/* Garis Tengah (Tiang Listrik) */
+.timeline-baru::after {
+    content: '';
+    position: absolute;
+    width: 4px;
+    background-color: #4facfe;
+    top: 0;
+    bottom: 0;
+    left: 50%; /* Posisi pas di tengah layar */
+    margin-left: -2px;
+}
+
+/* --- 2. KOTAK ITEM (Mobil) --- */
+.timeline-item {
+    padding: 10px 40px;
+    position: relative;
+    width: 50%; /* Lebar kotak harus PAS 50% */
+    background-color: transparent;
+    box-sizing: border-box; /* Wajib ada biar padding gak ngerusak ukuran */
+}
+
+/* --- 3. LOGIKA ZIG-ZAG (KUNCI UTAMA) --- */
+
+/* Item GANJIL (1, 3, 5) -> Tetap di KIRI */
+.timeline-item:nth-child(odd) {
+    left: 0; 
+    text-align: right; /* Teks rata kanan (mendekati garis tengah) */
+}
+
+/* Item GENAP (2, 4, 6) -> Pindah ke KANAN */
+.timeline-item:nth-child(even) {
+    left: 50%; /* Geser mulainya dari tengah */
+    text-align: left; /* Teks rata kiri (mendekati garis tengah) */
+}
+
+/* --- 4. TITIK BULAT (Lampu Lalu Lintas) --- */
+.titik {
+    width: 20px;
+    height: 20px;
+    background-color: #1a1a1a;
+    border: 4px solid #fff;
+    border-radius: 50%;
+    position: absolute;
+    top: 15px;
+    z-index: 10;
+    /* Hapus pengaturan lama biar gak bentrok */
+    margin: 0;
+    transform: none; 
+}
+
+/* Posisi Titik untuk Item KIRI (Tempel di kanan kotak) */
+.timeline-item:nth-child(odd) .titik {
+    right: -12px; /* Minus setengah lebar container timeline */
+    left: auto;   /* Matikan left */
+}
+
+/* Posisi Titik untuk Item KANAN (Tempel di kiri kotak) */
+.timeline-item:nth-child(even) .titik {
+    left: -12px;  /* Minus setengah lebar container timeline */
+    right: auto;  /* Matikan right */
+}
+
+/* --- 5. TAMPILAN HP (Balik jadi lurus lagi) --- */
+@media screen and (max-width: 768px) {
+    .timeline-baru::after {
+        left: 31px; /* Garis pindah ke kiri */
+    }
+    
+    .timeline-item {
+        width: 100%; /* Kotak jadi lebar penuh */
+        padding-left: 70px;
+        padding-right: 25px;
+    }
+    
+    /* Reset semua jadi rata kiri */
+    .timeline-item:nth-child(odd), 
+    .timeline-item:nth-child(even) {
+        left: 0;
+        text-align: left;
+    }
+    
+    /* Titik pindah ke kiri semua */
+    .timeline-item:nth-child(odd) .titik,
+    .timeline-item:nth-child(even) .titik {
+        left: 19px;
+        right: auto;
+    }
+}
+
+/* --- BAGIAN SECTION UTAMA --- */
+.work {
+    width: 85%;
+    margin: 50px auto;
+    text-align: center;
+    padding-top: 50px;
+    /* Tambahan agar tidak ada yang bocor ke samping */
+    box-sizing: border-box; 
+}
+
+.judul {
+    font-size: 36px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #fff;
+}
+.p {
+    color: #aaa;
+    margin-bottom: 30px;
+    margin-top: -20px;
+}
+/* --- FLEXBOX (Wadah Baris) --- */
+.row {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    /* Agar kolom bisa turun ke bawah saat layar sempit */
+    flex-wrap: wrap; 
+}
+
+.work-col h3 {
+    margin-top: 10px;
+    font-size: 20px;
+    color: #fff;
+    /* Pastikan judul ada di atas layer (z-index) */
+    position: relative; 
+    z-index: 5;
+    bottom: 0;            /* Posisi awal nempel di bawah */
+    opacity: 0;           /* Awalnya hilang */
+    transition: 0.5s;
+}
+
+/* --- KOLOM KARTU --- */
+.work-col {
+    flex-basis: 30%; /* Ubah jadi 30% atau 31% biar aman gap-nya */
+    border-radius: 10px;
+    margin-bottom: 50px;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    background-color: #262626;
+    padding: 20px;
+    border: 1px solid #333;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+    /* Agar isi kartu (gambar) bisa di-tengah */
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+}
+
+/* --- GAMBAR --- */
+.work-col img {
+    width: 60%;         /* Karena Anda pakai 60%, gambar jadi kecil */
+    height: 150px;
+    object-fit: cover;
+    display: block;
+    border-radius: 10px;
+    transition: 0.5s;
+    
+    /* PERBAIKAN: Agar gambar pas di tengah kartu */
+    margin-top: 20px;   /* Jarak dari atas */
+    margin-bottom: 20px;
+}
+
+/* --- LAYER (EFEK WARNA) --- */
+.work-col .layer {
+    background: transparent;
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    transition: 0.5s;
+    border-radius: 10px;
+    opacity: 0;           /* Awalnya bening/hilang */
+    transition: 0.5s;     /* Animasi halus selama 0.5 detik */
+}
+
+.work-col:hover .layer {
+    opacity: 1;           /* Jadi terlihat */
+}
+
+/* Munculkan & Naikkan Teksnya */
+.work-col:hover .layer h3 {
+    bottom: 45%;          /* Teks naik ke tengah */
+    opacity: 1;           /* Teks jadi terlihat */
+}
+
+/* Bonus: Gambar Membesar Sedikit (Zoom) */
+.work-col:hover img {
+    transform: scale(1.1); /* Gambar membesar 10% */
+}
+
+/* --- WAJIB: RESPONSIF UNTUK HP --- */
+/* Tanpa ini, kotak Anda akan gepeng sekali di HP */
+@media screen and (max-width: 768px) {
+    .work-col {
+        flex-basis: 100%; /* Di HP, lebar kartu jadi 100% */
+        margin-bottom: 20px;
+    }
+    
+    .work-col img {
+        width: 80%; /* Di HP gambar dibesarkan sedikit */
+    }
+}
+
+/* --- FOOTER --- */
+.contac {
+    width: 100%;
+    margin: 0;
+    text-align: center;
+    padding: 60px 30px;
+    background: linear-gradient(180deg, #050505, #000);
+}
+
+/* Judul */
+.judulsec {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 40px;
+    color: #7fb8ff;
+    letter-spacing: 2px;
+    text-shadow: 0 0 12px rgba(79, 172, 254, 0.5);
+}
+
+/* Baris */
+.roww {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+/* Kartu Sosmed */
+.contac-y {
+    min-width: 260px;
+    width: 100%;
+    max-width: 520px;
+    display: flex;
+    align-items: center;
+    padding: 16px 30px;
+    border-radius: 999px;
+    background: rgba(20, 20, 20, 0.75);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    transition: all 0.35s ease;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+}
+
+/* Hover efek */
+.contac-y:hover {
+    transform: translateY(-6px) scale(1.01);
+    box-shadow: 0 15px 40px rgba(79, 172, 254, 0.35);
+    border-color: rgba(79, 172, 254, 0.8);
+}
+
+/* Logo */
+.contac-y img {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+    margin-right: 20px;
+    filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.4));
+}
+
+/* Teks */
+.contac-y h3 {
+    margin: 0;
+    font-size: 18px;
+    color: #fff;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+/* Animasi muncul */
+.contac-y {
+    animation: muncul 0.8s ease forwards;
+}
+
+@keyframes muncul {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* Terapkan Animasi ke Elemen Hero */
+.hero .konten {
+    animation: muncul 1.5s ease-out forwards; /* Durasi 1.5 detik */
+}
+
+/* Terapkan ke Foto Hero agar goyang dikit (Floating) */
+.hero img {
+    animation: goyang 3s infinite ease-in-out;
+}
+
+@keyframes goyang {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-10px); } /* Naik dikit */
+    100% { transform: translateY(0); }
+}
+/* Scroll Reveal */
+/* Efek muncul saat scroll */
+.reveal {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 0.8s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* Dark Mode Button */
+#modeBtn {
+    background: transparent;
+    border: 1px solid #4facfe;
+    color: #4facfe;
+    padding: 5px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+/* ===== LIGHT MODE ===== */
+body.light {
+    background: #f5f7fb;
+    color: #111;
+}
+
+/* Navbar */
+body.light nav {
+    background: #ffffff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* Section hero */
+body.light .hero {
+    background: linear-gradient(135deg, #e8f1ff, #ffffff);
+}
+
+/* Judul */
+body.light h1,
+body.light h2,
+body.light h3,
+body.light p {
+    color: #111 !important;
+}
+
+/* Tombol */
+body.light .btn,
+body.light .btn-primary {
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    color: #fff;
+}
+
+/* Card / box */
+body.light .card,
+body.light .project-card,
+body.light .contac-y {
+    background: #ffffff;
+    border: 1px solid #ddd;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+/* ===== LIGHT MODE - FOOTER ===== */
+body.light .contac {
+    background: #f5f7fb !important;
+}
+
+body.light .judulsec {
+    color: #1f3a5f !important;
+}
+
+body.light .contac-y {
+    background: #ffffff !important;
+    border: 1px solid #ddd;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+body.light .contac-y h3 {
+    color: #111 !important;
+}
+
+/* copyright */
+body.light .footer-bottom {
+    background: #f5f7fb !important;
+    border-top: 1px solid #ddd;
+}
+
+body.light .footer-bottom p {
+    color: #555 !important;
+}
+
+/* Transisi halus untuk perubahan mode */
+.hero h1, .hero p {
+    transition: 0.3s ease;
+}
+
+body.light .hero h1 {
+    background: linear-gradient(135deg, #2563eb, #06b6d4);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* DARK MODE NAVBAR FIX */
+
+
+/* Preloader */
+#preloader {
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    background: #0a0a0a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+.loader {
+    width: 60px;
+    height: 60px;
+    border: 6px solid #333;
+    border-top: 6px solid #4facfe;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+@keyframes spin {
+    100% { transform: rotate(360deg); }
+}
+
+/* Hover kartu karya */
+.work-col:hover {
+    transform: translateY(-10px);
+}
+
+body.light .pendidikan,
+body.light .pendidikan h1,
+body.light .pendidikan h3,
+body.light .pendidikan p {
+    color: #111;
+}
+
+body.dark .navbar {
+  background: rgba(20, 20, 20, 0.95) !important;
+}
+body.light .navbar {
+  background: rgba(255, 255, 255, 0.9) !important;
+}

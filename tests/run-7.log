@@ -1,0 +1,38 @@
+﻿Portfolio Website — Task 7 (Hero visual revision pass) test run
+Command: node tests/dom.test.js  (run from d:\coba)
+Note: captured from the background-process terminal output because the
+interactive shell redirect produced an empty/garbled capture.
+
+Result: ALL ASSERTIONS PASSED
+DONE: 147 assertions passed across all groups.
+
+Sections covered:
+== Navbar: menu items, Hire Me, anchor targets (Req 1.1, 1.3) ==
+== Hero: gradient background, circular glow photo, content, buttons (Req 2.1-2.3, 2.6, 2.7) ==
+== About: two columns, description/experience/Download CV, Info Cards (Req 3.1-3.3) ==
+== Services: four cards with icon, title, description (Req 4.1, 4.2) ==
+== Projects: one card per project and derived filter buttons (Req 5.1, 5.2) ==
+== Certification entries: derived filter option and matching-only cards (Req 5.8) ==
+== filterProjects: category selection and All behavior (Req 5.3, 5.4) ==
+== Detail Modal: open population and close controls (Req 5.5, 5.6) ==
+== Footer: three social anchors opening in a new tab (Req 6.2, 6.3) ==
+== CTA/Footer: one continuous gradient ending in black (Req 6.1, 6.4) ==
+== Projects fetch failure: inline fallback, page intact (Req 5.7) ==
+
+Hero revision assertions (new for task 7):
+  PASS hero Icon Photo src resolves to assets/images/bg-icon.jpg (Req 2.1)
+  PASS the .hero rule carries the full-black dark blue gradient (Req 2.1)
+  PASS the .hero rule references no background-image url() (no photograph, Req 2.1)
+  PASS the stylesheet no longer points any background at the icon photograph (Req 2.1)
+  PASS the hero photo container keeps no black backdrop box background (Req 2.7)
+  PASS the Icon Photo renders as a circle (Req 2.7)
+  PASS the Icon Photo is cropped with object-fit: cover (Req 2.7)
+  PASS the Icon Photo is anchored with object-position: center top (Req 2.7)
+  PASS the Icon Photo carries the thin blue glow shadow (Req 2.7)
+  PASS hero primary button "View My Work" targets #projects
+  PASS hero secondary button "Contact Me" targets #contact
+  PASS the hero no longer contains a trust-logos row element (Req 2.6)
+  PASS the hero contains only the Icon Photo image (icon row removed, Req 2.6)
+  PASS the removed icon row asset mhs_logo.png is not referenced inside the hero (Req 2.6)
+  PASS the removed icon row asset music.png is not referenced inside the hero (Req 2.6)
+  PASS the removed icon row asset kom.png is not referenced inside the hero (Req 2.6)
